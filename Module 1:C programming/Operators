@@ -1,0 +1,127 @@
+/******************************************************************************
+
+                            Online C Compiler.
+                Code, Compile, Run and Debug C program online.
+Write your code in this editor and press "Run" button to compile and execute it.
+
+*******************************************************************************/
+
+#include <stdio.h>
+
+int main()
+{
+    /*printf("Hello Rakshita\n");
+    int a=16;
+    int b=6;
+    printf("add:%d\n",a+b);
+    printf("%d\n",a-b);
+    printf("%d\n",a*b);
+    printf("%d\n",a/b);
+    printf("%d\n",a%b);
+
+printf("assignment operators\n");
+    int c=3;
+    printf("%d\n",c);
+     c+=6;
+    printf("%d\n",c);
+     c-=1;
+    printf("%d\n",c);
+     c*=25;
+    printf("%d\n",c);
+     c/=3;
+    printf("%d\n",c);
+     c%=2;
+    printf("%d\n",c);
+    
+
+printf("unary operators\n");
+    int d=8;
+    printf("%d\n",d);
+    printf("%d\n",d++);
+    printf("%d\n",d);
+    printf("%d\n",++d);
+
+printf("relational operators\n");
+    int e=5;
+    int f=10;
+    printf("%d\n",e!=f);
+    printf("%d\n",e==f);
+    printf("%d\n",e<=f);
+    printf("%d\n",e>=f);
+    printf("%d\n",e<f);
+    
+printf("sizeof operators\n");
+    printf("%zu\n",sizeof(e));
+    char name[]="rakshitha";
+    printf("%zu\n",sizeof(name));
+    char n='r';
+    printf("%zu\n",sizeof(n));
+printf("logical operators\n");
+    int e=5;
+    int f=10;
+    printf("%d\n",e!=f && e>f);
+    printf("%d\n",e==f && e>f);
+     printf("%d\n",e!=f || e>f);
+    printf("%d\n",e==f || e>f);
+     printf("%d\n",!(e!=f && e>f));
+
+printf("bitwise operators\n");  
+    
+   printf("%d\n",e&f);
+    printf("%d\n",e|f);
+    printf("%d\n",e^f);
+    printf("%d\n",~e);
+    printf("%d\n",e<<1);
+    printf("%d\n",e>>1);*/
+
+printf("comma operators\n"); 
+    int a,b,c;
+    c=(a=6,b=9,a*b);
+    printf("%d\n",c);
+
+printf("ternary operators\n");
+    
+    int d;
+     int e=5;
+    int f=10;
+    d=(e>f)?e:f;
+     printf("%d\n",d);
+    
+printf("%d %s",d,(e%2==0)?"even":"odd");
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    return 0;
+}
